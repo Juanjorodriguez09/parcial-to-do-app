@@ -1,10 +1,6 @@
-function errorMiddleware(err, req, res, next) {
-  console.error(err);
-
-  const status = err.status || 500;
-  const message = err.message || 'Internal server error';
-
-  res.status(status).json({ error: message });
+/* eslint-disable no-unused-vars */
+function notFoundMiddleware(req, res, next) {
+  res.status(404).json({ error: 'Not found' });
 }
 
-module.exports = errorMiddleware;
+module.exports = notFoundMiddleware;
