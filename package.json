@@ -1,0 +1,29 @@
+{
+  "name": "parcial-to-do-app",
+  "version": "1.0.0",
+  "description": "ToDo API parcial - users & tasks",
+  "main": "src/server.js",
+  "license": "ISC",
+  "scripts": {
+    "dev": "node src/server.js",
+    "start": "node src/server.js",
+
+    "test": "jest --runInBand",
+    "test:unit": "jest --runInBand tests/unit",
+    "test:integration": "jest --runInBand tests/integration",
+    "test:system": "jest --runInBand tests/system",
+
+    "lint": "eslint src tests",
+    "ci": "npm run lint && npm run test:unit && npm run test:integration && npm run test:system && echo OK"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.1",
+    "jest": "^30.2.0",
+    "nodemon": "^3.1.11",
+    "supertest": "^7.1.4"
+  }
+}
